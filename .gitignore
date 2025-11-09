@@ -1,4 +1,8 @@
 # Node / TypeScript
 node_modules/
 dist/
-.env
+build/
+
+# Environment variables
+/backend/.env
+/frontend/.env
